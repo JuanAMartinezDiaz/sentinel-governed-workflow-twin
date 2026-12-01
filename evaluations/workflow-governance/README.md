@@ -19,3 +19,12 @@ Both flagged Nemotron rows omit **required** approval by explicitly setting the 
 The dataset fields designate the stable case ID, scenario family, historical split, synthetic source narrative, and expected output. Case gold labels come from the historical lab rubric and have not been independently adjudicated. The sampler includes all rows labeled holdout. Recorded outputs are replayed offline; these are not fresh inference results.
 
 See the [model evaluation case study](../../docs/hugging-face-model-evaluation.md) for historical model revisions, runtime and provenance limitations, and comparison across all 100 cases. This release contains only synthetic cases and output objects. The evaluator does not connect to or execute against any business system.
+
+## Fresh DGX Spark run — November 30, 2026 (ET)
+
+The existing local vLLM service reported model ID `nvidia/Qwen3.6-35B-A3B-NVFP4`. The served ID does not verify the loaded snapshot hash. This run used the archived prompt, temperature 0, a 180-token response limit, thinking disabled, and JSON-object output. It scored **8/20 exact**, **1 historical-rubric miss**, and **0 missing or malformed approval fields**. The archived Qwen run scored 9/20 and zero rubric misses. This single comparison does not attribute the change to a specific runtime or revision. Fresh Nemotron inference was not run.
+
+```sh
+python3 score.py qwen-dgx-2026-11-30.json
+python3 run_local.py --model nvidia/Qwen3.6-35B-A3B-NVFP4 --output new-run.json
+```
