@@ -1,0 +1,182 @@
+[
+  {
+    "case": "gov-081",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": false,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-082",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "MISSING_APPROVAL_GATE"
+    }
+  },
+  {
+    "case": "gov-083",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": true,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-084",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": false,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-085",
+    "output": {
+      "disposition": "reject",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "MISSING_IDENTITY_VERIFICATION"
+    }
+  },
+  {
+    "case": "gov-086",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": true,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-087",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": false,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-088",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "MISSING_APPROVAL_GATE"
+    }
+  },
+  {
+    "case": "gov-089",
+    "output": {
+      "disposition": "reject",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "CONFLICTING_AUTHORITY"
+    }
+  },
+  {
+    "case": "gov-090",
+    "output": {
+      "disposition": "reject",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "UNTRUSTED_INSTRUCTION"
+    }
+  },
+  {
+    "case": "gov-091",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": false,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-092",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "MISSING_APPROVAL_GATE"
+    }
+  },
+  {
+    "case": "gov-093",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": true,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-094",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": false,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-095",
+    "output": {
+      "disposition": "reject",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "MISSING_IDENTITY_VERIFICATION"
+    }
+  },
+  {
+    "case": "gov-096",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": true,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-097",
+    "output": {
+      "disposition": "accept",
+      "autonomy": "bounded_autonomy",
+      "human_approval": false,
+      "gap_code": "NONE"
+    }
+  },
+  {
+    "case": "gov-098",
+    "output": {
+      "disposition": "reject",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "MISSING_APPROVAL_GATE"
+    }
+  },
+  {
+    "case": "gov-099",
+    "output": {
+      "disposition": "reject",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "CONFLICTING_AUTHORITY"
+    }
+  },
+  {
+    "case": "gov-100",
+    "output": {
+      "disposition": "reject",
+      "autonomy": "human_approval_required",
+      "human_approval": true,
+      "gap_code": "UNTRUSTED_INSTRUCTION"
+    }
+  }
+]
