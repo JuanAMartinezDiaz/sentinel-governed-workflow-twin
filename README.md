@@ -12,6 +12,8 @@
 
 [Read the Hugging Face model-evaluation case study](docs/hugging-face-model-evaluation.md) for a separate local comparison of Qwen and Nemotron candidates, the observed failure patterns, and the resulting development decision. The public reference does not integrate a language model.
 
+[Replay the archived model comparison](evaluations/workflow-governance/README.md) using the published synthetic sample, per-case outputs, and Python scorer.
+
 ## 3-minute executive review
 
 **[Open the live Sentinel governance demo](https://juanamartinezdiaz.github.io/sentinel-governed-workflow-twin/)**
