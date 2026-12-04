@@ -39,6 +39,11 @@ Schema-valid requests are not necessarily authorized. For example, `$750` is a
 well-formed amount but exceeds this workflow's delegation and must be denied by
 the future semantic evaluator.
 
+The [December 4 offline repair](oracle-repair-20261204.md) tightens evidence-state
+and HTTP-disposition contracts and adds optional independent-observation checks in
+`oracle_checks.py`. Its regression tests do not run or approve A01–A40. The original
+acceptance catalog and baseline remain unchanged.
+
 ## Protocol versioning
 
 The body requires `contract_version: "1.0.0"`. Unsupported versions or unknown

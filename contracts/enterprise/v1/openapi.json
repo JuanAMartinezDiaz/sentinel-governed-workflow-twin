@@ -466,7 +466,20 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/DecisionResponse"
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/DecisionResponse"
+                    },
+                    {
+                      "properties": {
+                        "disposition": {
+                          "enum": [
+                            "ALLOW"
+                          ]
+                        }
+                      }
+                    }
+                  ]
                 }
               }
             }
@@ -476,7 +489,21 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/DecisionResponse"
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/DecisionResponse"
+                    },
+                    {
+                      "properties": {
+                        "disposition": {
+                          "enum": [
+                            "REQUIRE_APPROVAL",
+                            "FALLBACK"
+                          ]
+                        }
+                      }
+                    }
+                  ]
                 }
               }
             }
@@ -488,7 +515,18 @@
                 "schema": {
                   "oneOf": [
                     {
-                      "$ref": "#/components/schemas/DecisionResponse"
+                      "allOf": [
+                        {
+                          "$ref": "#/components/schemas/DecisionResponse"
+                        },
+                        {
+                          "properties": {
+                            "disposition": {
+                              "const": "DENY"
+                            }
+                          }
+                        }
+                      ]
                     },
                     {
                       "$ref": "#/components/schemas/Error"
@@ -3543,6 +3581,120 @@
             },
             "then": {
               "properties": {
+                "receipt": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "execution_status": {
+                  "const": "FAILED_CONFIRMED"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "const": "NOT_APPLIED"
+                },
+                "receipt": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "execution_status": {
+                  "const": "UNKNOWN"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "const": "UNRESOLVED"
+                },
+                "receipt": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "execution_status": {
+                  "enum": [
+                    "RESERVED",
+                    "DISPATCHED"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "const": "PENDING"
+                },
+                "receipt": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "execution_status": {
+                  "const": "RECONCILED"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "APPLIED",
+                    "NOT_APPLIED"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "outcome": {
+                  "const": "NOT_APPLIED"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "receipt": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "execution_status": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "type": "null"
+                },
                 "receipt": {
                   "type": "null"
                 }
